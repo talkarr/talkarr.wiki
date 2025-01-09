@@ -1,0 +1,1 @@
+Hi! You can find the wiki / documentation here: https://wiki.talkarr.app/
